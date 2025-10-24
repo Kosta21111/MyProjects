@@ -1,0 +1,10 @@
+C:\Users\Костя\Desktop\РПнаС#\ЛР3\ЛР3\ЛР3\bin\Debug\ЛР3.exe.config
+C:\Users\Костя\Desktop\РПнаС#\ЛР3\ЛР3\ЛР3\bin\Debug\ЛР3.exe
+C:\Users\Костя\Desktop\РПнаС#\ЛР3\ЛР3\ЛР3\bin\Debug\ЛР3.pdb
+C:\Users\Костя\Desktop\РПнаС#\ЛР3\ЛР3\ЛР3\obj\Debug\ЛР3.csproj.AssemblyReference.cache
+C:\Users\Костя\Desktop\РПнаС#\ЛР3\ЛР3\ЛР3\obj\Debug\ЛР3.Form1.resources
+C:\Users\Костя\Desktop\РПнаС#\ЛР3\ЛР3\ЛР3\obj\Debug\ЛР3.Properties.Resources.resources
+C:\Users\Костя\Desktop\РПнаС#\ЛР3\ЛР3\ЛР3\obj\Debug\ЛР3.csproj.GenerateResource.cache
+C:\Users\Костя\Desktop\РПнаС#\ЛР3\ЛР3\ЛР3\obj\Debug\ЛР3.csproj.CoreCompileInputs.cache
+C:\Users\Костя\Desktop\РПнаС#\ЛР3\ЛР3\ЛР3\obj\Debug\ЛР3.exe
+C:\Users\Костя\Desktop\РПнаС#\ЛР3\ЛР3\ЛР3\obj\Debug\ЛР3.pdb
