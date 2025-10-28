@@ -8,3 +8,14 @@ C:\Users\Костя\Desktop\РПнаС#\ЛР3\ЛР3\ЛР3\obj\Debug\ЛР3.csproj
 C:\Users\Костя\Desktop\РПнаС#\ЛР3\ЛР3\ЛР3\obj\Debug\ЛР3.csproj.CoreCompileInputs.cache
 C:\Users\Костя\Desktop\РПнаС#\ЛР3\ЛР3\ЛР3\obj\Debug\ЛР3.exe
 C:\Users\Костя\Desktop\РПнаС#\ЛР3\ЛР3\ЛР3\obj\Debug\ЛР3.pdb
+C:\Users\ehdli\github\Kosta21111\MyProjects\ЛР3\bin\Debug\ЛР3.exe.config
+C:\Users\ehdli\github\Kosta21111\MyProjects\ЛР3\bin\Debug\ЛР3.exe
+C:\Users\ehdli\github\Kosta21111\MyProjects\ЛР3\bin\Debug\ЛР3.pdb
+C:\Users\ehdli\github\Kosta21111\MyProjects\ЛР3\obj\Debug\ЛР3.csproj.AssemblyReference.cache
+C:\Users\ehdli\github\Kosta21111\MyProjects\ЛР3\obj\Debug\ЛР3.csproj.SuggestedBindingRedirects.cache
+C:\Users\ehdli\github\Kosta21111\MyProjects\ЛР3\obj\Debug\ЛР3.Form1.resources
+C:\Users\ehdli\github\Kosta21111\MyProjects\ЛР3\obj\Debug\ЛР3.Properties.Resources.resources
+C:\Users\ehdli\github\Kosta21111\MyProjects\ЛР3\obj\Debug\ЛР3.csproj.GenerateResource.cache
+C:\Users\ehdli\github\Kosta21111\MyProjects\ЛР3\obj\Debug\ЛР3.csproj.CoreCompileInputs.cache
+C:\Users\ehdli\github\Kosta21111\MyProjects\ЛР3\obj\Debug\ЛР3.exe
+C:\Users\ehdli\github\Kosta21111\MyProjects\ЛР3\obj\Debug\ЛР3.pdb
