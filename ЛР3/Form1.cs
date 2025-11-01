@@ -422,6 +422,79 @@ namespace ЛР3
             Base.Add(Data);
             this.Controls.Add(Data);
         }
+
+        private void MaxSpeedButton_Click_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                var maxSpeed = Tanks.Max(n => n.max_speed);
+                var maxSpeedTanks = Tanks.Where(t => t.max_speed == maxSpeed).ToList();
+
+                ClearData();
+
+                if (maxSpeedTanks.Count == 0)
+                {
+                    MessageBox.Show("Не найдено танков в базе данных", "Информация",
+                                  MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    return;
+                }
+
+                string[] Heads = new string[5] { "Название", "Тип", "Производитель", "Макс. скорость, км/ч", "Калибр орудия, мм" };
+
+                var Data = new DataGridView
+                {
+                    ColumnCount = 5,
+                    RowCount = maxSpeedTanks.Count,
+                    Font = new Font("Comic Sans MS", 16),
+                    Size = new Size(900, 500),
+                    Location = new Point(200, 100)
+                };
+
+                Data.ColumnHeadersHeight = 70;
+
+                // Настройка колонок
+                for (int j = 0; j < Data.Columns.Count; j++)
+                {
+                    Data.Columns[j].Width = 180;
+                    Data.Columns[j].HeaderText = Heads[j];
+                }
+
+                // Настройка строк
+                foreach (DataGridViewRow row in Data.Rows)
+                {
+                    row.Height = 70;
+                }
+
+                // Заполнение данными
+                for (int i = 0; i < maxSpeedTanks.Count; i++)
+                {
+                    Data[0, i].Value = maxSpeedTanks[i].name;
+                    Data[1, i].Value = maxSpeedTanks[i].type;
+                    Data[2, i].Value = maxSpeedTanks[i].country;
+                    Data[3, i].Value = maxSpeedTanks[i].max_speed;
+                    Data[4, i].Value = maxSpeedTanks[i].caliber;
+
+                    // Подсветка строки с максимальной скоростью
+                    Data.Rows[i].DefaultCellStyle.BackColor = Color.LightGreen;
+                }
+
+                Base.Add(Data);
+                this.Controls.Add(Data);
+
+                // Формирование информационного сообщения
+                string tankNames = string.Join(", ", maxSpeedTanks.Select(t => t.name));
+                string message = $"Максимальная скорость: {maxSpeed} км/ч\n\n" +
+                                $"Танки с максимальной скоростью:\n{tankNames}\n\n" +
+                                $"Количество: {maxSpeedTanks.Count}";
+
+                //MessageBox.Show(message, "Самые скоростные танки",MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Ошибка при поиске танков: {ex.Message}", "Ошибка",
+                               MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
     }
 
     class Tank

@@ -41,6 +41,7 @@
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
+            this.MaxSpeedButton_Click = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // OpenBase
@@ -97,7 +98,7 @@
             "Тяжёлый танк",
             "ПТ-САУ",
             "САУ"});
-            this.comboBox1.Location = new System.Drawing.Point(1105, 37);
+            this.comboBox1.Location = new System.Drawing.Point(1497, 12);
             this.comboBox1.Name = "comboBox1";
             this.comboBox1.Size = new System.Drawing.Size(242, 46);
             this.comboBox1.TabIndex = 4;
@@ -188,11 +189,24 @@
             this.label3.TabIndex = 12;
             this.label3.Text = "км/ч";
             // 
+            // MaxSpeedButton_Click
+            // 
+            this.MaxSpeedButton_Click.Font = new System.Drawing.Font("Comic Sans MS", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.MaxSpeedButton_Click.Location = new System.Drawing.Point(1066, 12);
+            this.MaxSpeedButton_Click.Name = "MaxSpeedButton_Click";
+            this.MaxSpeedButton_Click.Size = new System.Drawing.Size(425, 95);
+            this.MaxSpeedButton_Click.TabIndex = 13;
+            this.MaxSpeedButton_Click.Text = "найти танк с максимальной скоростью";
+            this.MaxSpeedButton_Click.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.MaxSpeedButton_Click.UseVisualStyleBackColor = true;
+            this.MaxSpeedButton_Click.Click += new System.EventHandler(this.MaxSpeedButton_Click_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1924, 1055);
+            this.Controls.Add(this.MaxSpeedButton_Click);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
@@ -229,6 +243,7 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Button MaxSpeedButton_Click;
     }
 }
 
