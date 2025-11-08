@@ -81,6 +81,9 @@
     Валидация ввода (проверка корректности диапазона)
 
 
+
+
+```mermaid
 flowchart TD
     Start[Запуск приложения] --> Load[Form1_Load]
     Load --> InitData[Инициализация данных]
@@ -161,3 +164,4 @@ flowchart TD
     class Load,InitData,ClearOld,CreateTable,LoadData,Display process
     class CheckType,CheckCountry,CheckSpeed,CheckEmptyType,CheckEmptyCountry,CheckEmptySpeed,CheckEmptyCal,CheckEmptySpeedTanks decision
     class LoadTanks,LoadTypes,GetByType,GetByCountry,GetBySpeed,FindMaxCal,GetMaxCalTanks,FindMaxSpeed,GetMaxSpeedTanks data
+```
